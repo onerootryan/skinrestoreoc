@@ -80,7 +80,8 @@ export const business = {
     { days: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], open: '09:00', close: '18:00' },
   ],
   hoursDisplay: 'Tuesday – Saturday, 9am – 6pm',
-  hoursFull: 'By appointment only · Tuesday – Saturday, 9am – 6pm',
+  saturdayNote: 'Saturdays by phone only',
+  hoursFull: 'By appointment only · Tuesday – Saturday, 9am – 6pm · Saturdays by phone only',
   social: {
     google: '', // TODO: Google Business Profile URL
     instagram: 'https://www.instagram.com/skinrestoreoc/',

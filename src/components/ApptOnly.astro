@@ -8,6 +8,7 @@ const { hours = true, tone = 'dark' } = Astro.props;
   <span class="appt__dot" aria-hidden="true"></span>
   <strong class="appt__label">{b.hoursNote}</strong>
   {hours && <span class="appt__hrs">{b.hoursDisplay}</span>}
+  {hours && <span class="appt__hrs appt__sat">{b.saturdayNote}</span>}
 </p>
 
 <style>
@@ -25,6 +26,7 @@ const { hours = true, tone = 'dark' } = Astro.props;
     font-size: var(--t-md); letter-spacing: 0.01em; color: var(--marine);
   }
   .appt__hrs { font-size: var(--t-sm); color: var(--ink-70); }
+  .appt__sat { flex-basis: 100%; }
 
   .appt--light .appt__dot   { background: #fff; }
   .appt--light .appt__label { color: #fff; }
