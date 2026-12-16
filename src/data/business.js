@@ -82,7 +82,7 @@ export const business = {
   //   generate_lead  a sent contact form
   // Mark book_click, phone_click and generate_lead as key events in GA4 (Admin →
   // Events) so they show as conversions in reports.
-  ga4Id: '',
+  ga4Id: 'G-JF28169H9N', // GA4 account "Skin Restore" 421204575, property 570538603
 
   appointmentOnly: true,
   hoursNote: 'By appointment only',
