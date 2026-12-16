@@ -74,6 +74,16 @@ export const business = {
   // Booking happens on Square's site, so the Book click is the conversion.
   googleAds: { id: 'AW-16544075583', bookLabel: '17oYCPDFzbQdEL-e6tA9', callLabel: 'QzhkCOjAzbQdEL-e6tA9' },
 
+  // Google Analytics 4 (the spa's own property, not Skin Restore Rx). Leave blank
+  // and GA4 doesn't load. Paste the web stream's Measurement ID ('G-XXXXXXXXXX')
+  // and every page starts sending these events, alongside the Ads conversions:
+  //   book_click     a click on any Book button or /book link (Square Appointments)
+  //   phone_click    a click on the phone number (tel: link)
+  //   generate_lead  a sent contact form
+  // Mark book_click, phone_click and generate_lead as key events in GA4 (Admin →
+  // Events) so they show as conversions in reports.
+  ga4Id: '',
+
   appointmentOnly: true,
   hoursNote: 'By appointment only',
   hours: [
