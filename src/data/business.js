@@ -84,6 +84,14 @@ export const business = {
   // Events) so they show as conversions in reports.
   ga4Id: 'G-JF28169H9N', // GA4 account "Skin Restore" 421204575, property 570538603
 
+  // Meta (Facebook/Instagram) pixel for the spa's own ad account, never the
+  // Skin Restore Rx pixel. Leave blank and the pixel doesn't load. Paste the
+  // spa pixel's numeric ID and every page sends PageView plus these events:
+  //   Schedule  a click on any Book button or /book link (Square Appointments)
+  //   Contact   a click on the phone number (tel: link)
+  //   Lead      a sent contact form
+  metaPixelId: '',
+
   appointmentOnly: true,
   hoursNote: 'By appointment only',
   hours: [
