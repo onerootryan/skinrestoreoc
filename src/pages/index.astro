@@ -28,8 +28,10 @@ const treatments = [
   { href: '/oxygen-facial', name: 'BREEZE Cryo Oxygen', line: 'Needle-free hydration and nutrient infusion. Nothing touches your skin but air.' },
   { href: '/cryo-facial', name: 'Cool Restore Cryo', line: 'Controlled cooling to firm, de-puff and calm. Book it before an event.' },
   { href: '/teen-facial', name: 'Teen Facial', line: 'A proper professional treatment for teenage skin, with safe extractions.' },
+  { href: '/acne-facial', name: 'Acne Facial', line: 'Deep cleansing, careful extractions and a clarifying peel for oily, breakout-prone skin.' },
+  { href: '/brightening-facial', name: 'Brightening Facial', line: 'Exfoliation, a brightening peel and serums for dull skin and uneven-looking tone.' },
   { href: '/dermaplaning', name: 'DermaPlane', line: 'Removes dead skin and fine vellus hair for an instantly smoother finish.' },
-  { href: '/chemical-peels', name: 'Chemical Peels', line: 'Mild to moderate peels for tone, texture and pigmentation.' },
+  { href: '/chemical-peels', name: 'Chemical Peels', line: 'Mild to moderate chemical peels in San Clemente for tone and texture, chosen for your skin.' },
   { href: '/biorepeel', name: 'BioRePeel', line: 'A TCA-strength peel with minimal visible peeling.' },
 ];
 ---
@@ -116,6 +118,7 @@ const treatments = [
   <section class="section--wash">
     <div class="page section">
       <h2>The full menu</h2>
+      <p class="tlist__guide">New to facials? See <a href="/facials">facials in San Clemente</a>, or go straight to <a href="/chemical-peels">chemical peels</a>.</p>
       <ul class="tlist">
         {treatments.map((t) => (
           <li class="tlist__item">
@@ -247,6 +250,7 @@ const treatments = [
   .sig__more { font-size: var(--t-sm); font-weight: 500; }
 
   /* Full menu */
+  .tlist__guide { color: var(--ink-70); margin-top: var(--s-3); }
   .tlist { list-style: none; padding: 0; margin: var(--s-6) 0 0; max-width: none; border-top: 1px solid var(--rule); }
   .tlist__item { margin: 0; border-bottom: 1px solid var(--rule); }
   .tlist__link {

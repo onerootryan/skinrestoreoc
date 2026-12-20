@@ -256,12 +256,12 @@
     "name": "DermaPlane",
     "serviceType": "Dermaplaning",
     "title": "Dermaplaning in San Clemente & Orange County | Skin Restore",
-    "description": "Dermaplaning in San Clemente and Orange County. Removes dead skin and fine vellus hair for a smooth, bright finish. Standalone treatment or add-on.",
+    "description": "Dermaplaning in San Clemente for South Orange County, near Dana Point and San Juan Capistrano. A smooth, bright finish with no downtime.",
     "image": "dermaplane.jpg",
     "pos": "40% center",
     "alt": "A sterile blade held at an angle against the jawline during a dermaplaning treatment",
-    "h1": "Dermaplaning",
-    "intro": "<p>No downtime, no recovery, and the smoothest your skin has felt in years.</p>\n<p>Dermaplaning uses a sterile surgical blade held at an angle to sweep away dead surface cells and the fine vellus hair — peach fuzz — that sits on top of them. What's left is skin that catches light instead of dulling it.</p>\n<p>Performed by Demi Broughton, a licensed esthetician, at our spa in San Clemente, serving Dana Point, San Juan Capistrano and Laguna Niguel.</p>",
+    "h1": "Dermaplaning in San Clemente and South Orange County",
+    "intro": "<p>No downtime, no recovery, and the smoothest your skin has felt in years.</p>\n<p>Skin Restore offers dermaplaning in San Clemente for clients across South Orange County, including Dana Point, San Juan Capistrano, Laguna Niguel and Rancho Mission Viejo.</p>\n<p>Dermaplaning uses a sterile blade held at an angle to sweep away dead surface cells and the fine vellus hair, or peach fuzz, that sits on top of them. What's left is skin that catches light instead of dulling it.</p>\n<p>Every treatment is performed by Demi Broughton, a licensed esthetician with 17 years of experience.</p>",
     "sections": [
       {
         "h2": "Why people keep coming back for this one",
@@ -310,8 +310,20 @@
         "a": "Yes — book two to three days before. That's long enough for any pinkness to settle and short enough that you're still perfectly smooth."
       },
       {
-        "q": "Where can I get dermaplaning near Dana Point or San Juan Capistrano?",
-        "a": "At Skin Restore, 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano. Appointments are Tuesday to Saturday, 9am to 6pm, and booking ahead is required. Saturday appointments are booked by phone."
+        "q": "Is dermaplaning good for sensitive skin?",
+        "a": "Often, yes. There are no acids or heat, so many sensitive clients tolerate it well. If your skin is in an active flare, has open spots or you've used strong retinoids in the past week, we'll wait or choose something calmer."
+      },
+      {
+        "q": "Dermaplaning or DiamondGlow: which should I book?",
+        "a": "Dermaplaning is best for peach fuzz and makeup that won't sit smoothly. DiamondGlow adds extraction and serum infusion. They pair well, and dermaplaning can be added to the start of a DiamondGlow appointment."
+      },
+      {
+        "q": "How much does dermaplaning cost?",
+        "a": "Pricing depends on whether you book it as a full treatment or an add-on, and is confirmed at your consultation. Call (949) 545-7919 and we'll talk it through."
+      },
+      {
+        "q": "Where can I get dermaplaning in South Orange County?",
+        "a": "At Skin Restore, 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano. Appointments are Tuesday to Saturday, 9am to 6pm, and booking ahead is required. Saturday appointments are booked by phone. We see clients from Dana Point, San Juan Capistrano, Laguna Niguel and Rancho Mission Viejo."
       }
     ],
     "related": [
@@ -323,80 +335,94 @@
     "slug": "chemical-peels",
     "name": "Chemical Peels",
     "serviceType": "Chemical peel",
-    "title": "Chemical Peels in Orange County | Skin Restore, San Clemente",
-    "description": "Mild to moderate chemical peels in San Clemente for tone, texture and pigmentation — customized to your skin by a licensed esthetician.",
+    "title": "Chemical Peels in San Clemente & South OC | Skin Restore",
+    "description": "Chemical peels in San Clemente, near Dana Point and San Juan Capistrano. Mild to moderate peels for brighter, smoother, more even-looking skin.",
     "image": "chemical-peel.jpg",
     "pos": "center center",
     "alt": "A client resting during a chemical peel appointment at Skin Restore, San Clemente",
-    "h1": "Chemical Peels",
-    "intro": "<p>A peel isn't one treatment — it's a category. The difference between a peel that transforms your skin and one that damages it comes down to choosing the right acid, at the right strength, for the right skin.</p>\n<p>That's the part we take seriously. We offer mild through moderate peels, and we'll be direct with you about which one you actually need.</p>\n<p>Every peel is chosen and applied by Demi Broughton, a licensed esthetician, at our spa in San Clemente, a short drive from Dana Point, San Juan Capistrano and Laguna Niguel.</p>",
+    "h1": "Chemical Peels in San Clemente, serving Dana Point, San Juan Capistrano and South Orange County",
+    "intro": "<p>A peel isn't one treatment. It's a category, and the result comes down to choosing the right acid, at the right strength, for the skin in front of us.</p>\n<p>That's the part we take seriously. We offer mild through moderate peels, and we'll be direct with you about which one you actually need.</p>\n<p>Every peel is chosen and applied by Demi Broughton, a licensed esthetician with 17 years of experience, at our spa in San Clemente. Clients come from Dana Point, San Juan Capistrano, Laguna Niguel, Rancho Mission Viejo and across South Orange County.</p>",
     "sections": [
       {
         "h2": "What a peel does",
-        "html": "<p>A chemical solution is applied to the skin to dissolve the bonds holding dead cells together. Those cells release and shed, revealing newer skin underneath — and the controlled exfoliation prompts your skin to increase cell turnover and collagen production going forward.</p>\n<p>How deep that goes determines everything: the result, the recovery time and the risk.</p>"
+        "html": "<p>A peel solution loosens the bonds that hold dead surface cells together. Those cells release and shed over the following days, and the fresher skin underneath looks brighter, smoother and more even.</p>\n<p>How deep the peel works decides everything else: how visible the change is, how much flaking you'll see, and how carefully the skin needs to be prepared.</p>"
       },
       {
-        "h2": "Our peel levels",
-        "html": "<p><strong>Mild / superficial</strong>\nTargets the outermost layer only. Brightens, smooths, evens tone. Little to no visible peeling — you may just feel slightly dry for a couple of days. Good as a monthly maintenance treatment and safe before events.\n<em>Best for:</em> dullness, mild congestion, general maintenance</p>\n<p><strong>Moderate</strong>\nReaches deeper into the epidermis. Expect three to five days of visible flaking. This is where you start seeing genuine change in pigmentation and texture.\n<em>Best for:</em> sun damage, melasma, post-acne marks, deeper lines</p>\n<p><strong>Acne-specific</strong>\nSalicylic and mandelic acid formulations that penetrate oil and clear congestion from inside the pore.\n<em>Best for:</em> active breakouts, blackheads, oily congested skin</p>\n<p><strong>Mandelic acid</strong>\nWorth calling out separately. Mandelic has a larger molecule than glycolic, so it penetrates more slowly and evenly — which makes it significantly safer for deeper skin tones, where aggressive peels can trigger post-inflammatory hyperpigmentation. We stock 5% and 8% mandelic for home use alongside our in-clinic treatments.\n<em>Best for:</em> sensitive skin, Fitzpatrick IV–VI, rosacea-prone skin, first-time peel clients</p>\n<p><strong>BioRePeel</strong>\nA 35% TCA peel with a biphasic formula designed to renew the skin with minimal visible peeling — the strength of a TCA peel, without the week of flaking.\n<em>Best for:</em> texture, tone and acne marks when you can't afford downtime</p>"
+        "h2": "Our peel menu",
+        "html": "<p><strong>Mild peel</strong><br>Works on the outermost layer only. Brightens, smooths and evens the look of tone, with little or no visible peeling. Good as a monthly maintenance peel and safe before most events.<br><em>Good for:</em> dullness, rough texture, a tired-looking complexion</p>\n<p><strong>Moderate peel</strong><br>Works a little deeper. Plan on three to five days of visible flaking. This is where the change in the look of sun spots, uneven tone and texture becomes obvious.<br><em>Good for:</em> sun spots, uneven-looking tone, lingering marks from old breakouts</p>\n<p><strong>Clarifying peel</strong><br>Salicylic and mandelic acid blends that cut through oil and clear congestion from the pore.<br><em>Good for:</em> oily, congested or breakout-prone skin, blackheads. Often part of our <a href=\"/acne-facial\">acne facial</a>.</p>\n<p><strong>Mandelic peel</strong><br>Mandelic acid has a larger molecule than glycolic, so it moves into the skin more slowly and evenly. That makes it a gentler choice for sensitive skin, redness-prone skin, first-time peel clients and deeper skin tones.<br><em>Good for:</em> sensitive skin, Fitzpatrick IV to VI, a first peel</p>\n<p><strong><a href=\"/biorepeel\">BioRePeel</a></strong><br>A 35% TCA biphasic peel designed to renew the skin with minimal visible peeling.<br><em>Good for:</em> texture and tone when you can't take time off for flaking</p>\n<p>Not sure which one fits? Book a consultation or a <a href=\"/brightening-facial\">brightening facial</a> and Demi will choose with you.</p>"
       },
       {
-        "h2": "What it helps with",
-        "html": "<ul>\n<li>Sun damage and pigmentation</li>\n<li>Melasma</li>\n<li>Acne and post-acne marks</li>\n<li>Fine lines and texture</li>\n<li>Dullness and uneven tone</li>\n<li>Enlarged pores</li>\n</ul>"
+        "h2": "What a peel can improve",
+        "html": "<ul>\n<li>The look of sun spots and uneven tone</li>\n<li>Dullness</li>\n<li>Rough texture and the look of fine lines</li>\n<li>Oily, congested skin and the look of enlarged pores</li>\n<li>Lingering marks left by old breakouts</li>\n</ul>"
       },
       {
         "h2": "What to expect",
-        "html": "<p><strong>Before:</strong> We may ask you to prep your skin at home for two to four weeks — especially if you're treating pigmentation. This matters. Prepping properly is what makes the difference between an even result and a patchy one.</p>\n<p><strong>During:</strong> The solution is applied and left on for a set time. You'll feel tingling, warmth or stinging depending on the depth. We monitor the whole time and neutralize when it's right.</p>\n<p><strong>After:</strong> Depending on depth — anywhere from slight tightness to five days of visible flaking. Do not pick. Do not peel it off. Let it come away on its own or you'll cause scarring or pigmentation.</p>\n<p><strong>Sunscreen is non-negotiable afterward.</strong> Freshly resurfaced skin burns and pigments easily. This is where people undo their own results.</p>"
+        "html": "<p><strong>Before:</strong> We may ask you to prepare your skin at home for two to four weeks, especially if even tone is the goal. Proper prep is what makes the difference between an even result and a patchy one.</p>\n<p><strong>During:</strong> The solution is applied and left on for a set time. You'll feel tingling or warmth depending on the depth. Demi stays with you the whole time and removes or neutralizes it when it's right.</p>\n<p><strong>After:</strong> Anywhere from slight tightness to five days of visible flaking, depending on depth. Don't pick or peel it off. Let it come away on its own.</p>\n<p><strong>Sunscreen is non-negotiable afterward.</strong> Freshly peeled skin burns and darkens easily, and South Orange County sun undoes results quickly.</p>"
+      },
+      {
+        "h2": "Chemical peels near Dana Point and San Juan Capistrano",
+        "html": "<p>Skin Restore is at 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano and twenty from Laguna Niguel and Mission Viejo. Parking is easy and every appointment is one to one with Demi, so the person who chooses your peel is the person who applies it and checks how your skin responded at the next visit.</p>"
       },
       {
         "h2": "Pricing",
-        "html": "<p>Pricing is confirmed at your consultation, once we've looked at your skin and agreed on a plan. Treatment length, the serums or settings we choose, and any add-ons all affect the cost — so we'd rather quote you accurately than guess.</p>\n<p>Call <strong>(949) 545-7919</strong> and we'll talk it through.</p>"
+        "html": "<p>Pricing is confirmed at your consultation, once we've looked at your skin and agreed on a plan. Treatment length, the products we choose and any add-ons all affect the cost, so we'd rather quote you accurately than guess.</p>\n<p>Call <strong>(949) 545-7919</strong> and we'll talk it through.</p>"
       }
     ],
     "faqs": [
       {
+        "q": "Which chemical peel should I start with?",
+        "a": "Most first-time clients start with a mild or mandelic peel. It shows how your skin responds before going deeper. If you have an event within two weeks, stay with a mild peel or choose BioRePeel."
+      },
+      {
         "q": "Will my face visibly peel?",
-        "a": "With a mild peel, usually not — maybe some dryness. With a moderate peel, yes, and you should plan for it. Don't book one three days before a wedding."
+        "a": "With a mild peel, usually not, maybe some dryness. With a moderate peel, yes, and you should plan for three to five days of flaking. Don't book one three days before a wedding."
       },
       {
         "q": "Are peels safe for darker skin?",
-        "a": "Yes, with the right acid and the right practitioner. We favor mandelic acid and conservative depths for Fitzpatrick IV–VI, and we prep the skin beforehand to reduce pigmentation risk. What we won't do is put an aggressive peel on skin that isn't a good candidate for it."
+        "a": "Yes, with the right acid and a careful approach. We favor mandelic acid and conservative depths for Fitzpatrick IV to VI, and we prepare the skin beforehand. What we won't do is put an aggressive peel on skin that isn't a good candidate for it."
       },
       {
-        "q": "How many will I need?",
-        "a": "For maintenance, one every four to six weeks. For pigmentation or scarring, a series of three to six."
+        "q": "How many peels will I need?",
+        "a": "For maintenance, one every four to six weeks. For uneven tone or texture, a series of three to six, spaced about four weeks apart."
+      },
+      {
+        "q": "What's the difference between a peel and DiamondGlow?",
+        "a": "DiamondGlow exfoliates mechanically and infuses serums in one pass, with no downtime. A peel uses acids and can work deeper on tone and texture, sometimes with flaking. Many clients alternate the two."
       },
       {
         "q": "Can I use retinol beforehand?",
-        "a": "Stop five to seven days before. Tell us everything you're using — retinoids, acids, prescription products — because it changes how your skin responds."
+        "a": "Stop five to seven days before. Tell us everything you're using, including retinoids, acids and prescription products, because it changes how your skin responds."
       },
       {
         "q": "Is it safe in pregnancy?",
-        "a": "Some are, some aren't. Tell us and we'll choose appropriately or recommend something else."
+        "a": "Some peels are, some aren't. Tell us and we'll choose appropriately or recommend something else."
       },
       {
-        "q": "Where can I get a peel near Dana Point or San Juan Capistrano?",
+        "q": "Where can I get a chemical peel near Dana Point or San Juan Capistrano?",
         "a": "At Skin Restore, 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano. Appointments are Tuesday to Saturday, 9am to 6pm, and booking ahead is required. Saturday appointments are booked by phone."
       }
     ],
     "related": [
-      "biorepeel"
+      "biorepeel",
+      "brightening-facial",
+      "acne-facial"
     ]
   },
   {
     "slug": "microchanneling",
     "name": "Micro Channeling",
     "serviceType": "Collagen induction treatment",
-    "title": "Microchanneling & Nano Needling, San Clemente",
-    "description": "Microchanneling, also called nano needling, in San Clemente. Stimulates your own collagen and drives growth factor serums deeper. Little downtime.",
+    "title": "Microneedling & Microchanneling in San Clemente | Skin Restore",
+    "description": "Microchanneling in San Clemente, a gentle, shallow form of microneedling for smoother, firmer-looking skin with little downtime. Near Dana Point and SJC.",
     "image": "microchanneling.jpg",
     "pos": "center center",
     "alt": "A microchanneling pen being used during a nano needling treatment",
-    "h1": "Microchanneling & Nano Needling",
-    "intro": "<p>The treatment that works with your skin rather than on it.</p>\n<p>Microchanneling creates thousands of tiny channels across the surface of the skin. Two things happen as a result: your skin begins producing fresh collagen to repair them, and the serums we apply reach a depth they could never reach on their own.</p>\n<p>The result builds over weeks rather than appearing overnight — and because you're growing your own collagen rather than borrowing someone else's, it lasts.</p>",
+    "h1": "Microneedling and Microchanneling in San Clemente",
+    "intro": "<p>The treatment that works with your skin rather than on it.</p>\n<p>Microchanneling is a shallow, comfortable form of microneedling. A precision pen creates thousands of tiny channels across the surface of the skin, the skin responds by renewing itself, and the serums we apply reach further than they could on their own.</p>\n<p>Results build over weeks rather than appearing overnight. Every treatment is performed by Demi Broughton, a licensed esthetician, at our spa in San Clemente, serving Dana Point, San Juan Capistrano and South Orange County.</p>",
     "sections": [
       {
-        "h2": "Nano needling and microchanneling are the same thing",
-        "html": "<p>You'll see this treatment called several names — microchanneling, nano needling, nano infusion. They describe the same approach: a pen creates microscopic channels in the surface of the skin so it renews itself, and so the serums applied during treatment reach past the barrier instead of sitting on top of it.</p>\n<p>If you've been comparing nano needling with traditional microneedling, the difference that matters is depth. Traditional microneedling works deeper and is aimed at structural change, with more recovery attached. This treatment stays in the surface layers — which is why there's little downtime, why it's comfortable, and why it suits skin that isn't ready for something more aggressive.</p>\n<p>Book it under either name. It's the same appointment.</p>"
+        "h2": "Microneedling in San Clemente: what we offer",
+        "html": "<p>If you searched for microneedling, this is the treatment Demi offers. Microchanneling, nano needling and nano infusion are names for the same approach: a surface-level form of microneedling.</p>\n<p>The difference that matters is depth. Deeper microneedling and RF microneedling are done in medical offices and come with more recovery. Microchanneling stays in the surface layers, which is why it's comfortable, why there's little downtime, and why it suits skin that isn't ready for something more aggressive. If deeper work would serve you better, we'll say so.</p>\n<p>Book it under any of these names. It's the same appointment.</p>"
       },
       {
         "h2": "How it works",
@@ -429,6 +455,10 @@
     ],
     "faqs": [
       {
+        "q": "Is microchanneling the same as microneedling?",
+        "a": "It's a shallower form of microneedling. It works in the surface layers of the skin, so it's more comfortable and has less downtime than deeper microneedling done in a medical office."
+      },
+      {
         "q": "Does it hurt?",
         "a": "Most people find it very manageable — a mild scratching or vibration rather than pain. The forehead and jawline are the most sensitive areas. We check in throughout and adjust."
       },
@@ -455,6 +485,10 @@
       {
         "q": "Can I combine it with other treatments?",
         "a": "Not on the same day as a peel or dermaplaning. We'd space those out. It pairs well with BREEZE or Cool Restore in the weeks between sessions."
+      },
+      {
+        "q": "Where can I get microneedling near Dana Point or San Juan Capistrano?",
+        "a": "At Skin Restore, 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano. Appointments are Tuesday to Saturday, 9am to 6pm, and booking ahead is required. Saturday appointments are booked by phone."
       }
     ],
     "related": [
@@ -521,6 +555,128 @@
     "related": [
       "chemical-peels",
       "dermaplaning"
+    ]
+  },
+  {
+    "slug": "acne-facial",
+    "name": "Acne Facial",
+    "serviceType": "Facial treatment",
+    "title": "Acne Facials in San Clemente | Skin Restore",
+    "description": "Acne facials in San Clemente for oily, congested and breakout-prone skin: deep cleansing, careful extractions and a clarifying peel. Near Dana Point and SJC.",
+    "image": "teen-facial.jpg",
+    "pos": "center center",
+    "alt": "A client having a deep-cleansing facial with extractions at Skin Restore, San Clemente",
+    "h1": "Acne Facials in San Clemente",
+    "intro": "<p>Breakout-prone skin needs a facial that clears pores without stripping or irritating the skin. Harsh scrubbing and squeezing tend to make things look worse, not better.</p>\n<p>An acne facial at Skin Restore is built for oily, congested and breakout-prone skin: a deep cleanse, careful extractions, a clarifying exfoliation and a calm finish, followed by a home routine you can actually keep up.</p>\n<p>Every facial is performed by Demi Broughton, a licensed esthetician with 17 years of experience, at our spa in San Clemente, serving Dana Point, San Juan Capistrano and South Orange County.</p>",
+    "sections": [
+      {
+        "h2": "What an acne facial includes",
+        "html": "<p><strong>1. A look at your skin.</strong> Where the congestion sits, how oily the skin is, what you're already using and what has or hasn't worked.</p>\n<p><strong>2. Deep cleansing.</strong> A double cleanse to lift oil and debris without leaving the skin tight.</p>\n<p><strong>3. Clarifying exfoliation.</strong> Usually a salicylic or mandelic <a href=\"/chemical-peels\">clarifying peel</a> that works inside the pore, chosen for your skin type.</p>\n<p><strong>4. Extractions, done properly.</strong> Blackheads and clogged pores are cleared with sterile tools and the right pressure. Inflamed spots are left alone, because forcing them is how marks happen.</p>\n<p><strong>5. A calming finish.</strong> A soothing mask or cooling step so you leave less red than you'd expect.</p>\n<p><strong>6. A home plan.</strong> A short routine for between visits. What you do at home every day matters more than any single facial.</p>"
+      },
+      {
+        "h2": "Who it's for",
+        "html": "<ul>\n<li>Oily or congested skin with clogged pores and blackheads</li>\n<li>Regular breakouts on the face, or breakouts that come and go with your cycle</li>\n<li>Adults who never had breakouts as a teenager and now do</li>\n<li>Anyone who has tried products on their own and wants a plan</li>\n</ul>\n<p>For teenagers, see our <a href=\"/teen-facial\">teen facial</a>, which follows the same approach with a simpler home routine.</p>"
+      },
+      {
+        "h2": "How often to come in",
+        "html": "<p>While congestion is building up, every two to four weeks keeps pores clear and lets us adjust the home routine. Once skin is calmer, every four to six weeks is usually enough to keep it that way.</p>"
+      },
+      {
+        "h2": "When to see a dermatologist first",
+        "html": "<p>An acne facial is a cosmetic, cleansing treatment. If breakouts are deep, painful or leaving scars, a dermatologist is the right first stop. We're happy to work alongside a plan from your dermatologist, and we'll tell you honestly if what we see needs medical care.</p>"
+      },
+      {
+        "h2": "Pricing",
+        "html": "<p>Pricing is confirmed at your consultation, once we've looked at your skin and agreed on a plan. Treatment length, the products we choose and any add-ons all affect the cost, so we'd rather quote you accurately than guess.</p>\n<p>Call <strong>(949) 545-7919</strong> and we'll talk it through.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I come in while I'm breaking out?",
+        "a": "Yes. That's what this facial is for. We adjust the steps to what your skin is doing that day and leave inflamed spots alone."
+      },
+      {
+        "q": "Will extractions leave marks?",
+        "a": "Done properly, they shouldn't. Most clients are slightly pink for an hour or two. Marks usually come from squeezing inflamed spots or using too much pressure, which we avoid."
+      },
+      {
+        "q": "I use prescription skin care. Can I still have an acne facial?",
+        "a": "Usually, yes, but tell us exactly what you use. Prescription retinoids and isotretinoin (Accutane) change which steps are safe, and in some cases we'll postpone exfoliation."
+      },
+      {
+        "q": "How many facials will I need?",
+        "a": "Most people see their skin look clearer after a few visits spaced two to four weeks apart, combined with a consistent home routine."
+      },
+      {
+        "q": "Where can I get an acne facial near Dana Point or San Juan Capistrano?",
+        "a": "At Skin Restore, 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano. Appointments are Tuesday to Saturday, 9am to 6pm, and booking ahead is required. Saturday appointments are booked by phone."
+      }
+    ],
+    "related": [
+      "teen-facial",
+      "chemical-peels",
+      "oxygen-facial"
+    ]
+  },
+  {
+    "slug": "brightening-facial",
+    "name": "Brightening Facial",
+    "serviceType": "Facial treatment",
+    "title": "Brightening Facials in San Clemente | Skin Restore",
+    "description": "A brightening facial in San Clemente for dull skin, sun spots and uneven-looking tone: exfoliation, a brightening peel and serums. Near Dana Point and SJC.",
+    "image": "chemical-peel.jpg",
+    "pos": "center center",
+    "alt": "A client relaxing during a brightening facial at Skin Restore, San Clemente",
+    "h1": "Brightening Facials in San Clemente",
+    "intro": "<p>Coastal sun shows up on skin. Years of beach days and school runs leave a complexion that looks duller and less even than it used to, with sun spots that make up can't quite cover.</p>\n<p>A brightening facial is built to make skin look brighter and more even: thorough exfoliation, a brightening peel chosen for your skin, and serums applied while the skin can take them in.</p>\n<p>Every facial is performed by Demi Broughton, a licensed esthetician with 17 years of experience, at our spa in San Clemente, serving Dana Point, San Juan Capistrano and South Orange County.</p>",
+    "sections": [
+      {
+        "h2": "What a brightening facial includes",
+        "html": "<p><strong>1. A look at your skin.</strong> Where the uneven tone sits, how sensitive your skin is, and what you use at home.</p>\n<p><strong>2. Exfoliation.</strong> Usually <a href=\"/diamondglow\">DiamondGlow</a> or <a href=\"/dermaplaning\">dermaplaning</a> to clear the dull surface layer.</p>\n<p><strong>3. A brightening peel.</strong> A mild or mandelic <a href=\"/chemical-peels\">peel</a> chosen for your skin type and tone, so it works evenly without irritation.</p>\n<p><strong>4. Serums and SPF.</strong> Brightening serums applied while absorption is at its best, finished with sunscreen.</p>"
+      },
+      {
+        "h2": "What to expect",
+        "html": "<p>Skin looks brighter and smoother straight away. A more even look to tone builds over a series: three to six facials, about four weeks apart, works for most people.</p>\n<p>There's usually little or no downtime. If a deeper peel suits you better, Demi will talk it through before anything is applied, including how much flaking to expect.</p>"
+      },
+      {
+        "h2": "Sun spots and uneven tone: being realistic",
+        "html": "<p>A facial improves the look of pigment that sits near the surface. Deeper or hormonal discoloration responds slowly and comes back quickly without daily sunscreen, so we'll be clear about what to expect from your skin specifically.</p>\n<p>If a spot is new, changing shape or color, or growing, see a dermatologist before any facial.</p>"
+      },
+      {
+        "h2": "Daily sunscreen keeps the result",
+        "html": "<p>Freshly exfoliated skin is more sensitive to sun. Wear broad-spectrum sunscreen every day and reapply when you're outdoors. It's the single biggest factor in whether brighter skin stays that way.</p>"
+      },
+      {
+        "h2": "Pricing",
+        "html": "<p>Pricing is confirmed at your consultation, once we've looked at your skin and agreed on a plan. Treatment length, the products we choose and any add-ons all affect the cost, so we'd rather quote you accurately than guess.</p>\n<p>Call <strong>(949) 545-7919</strong> and we'll talk it through.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a brightening facial safe for sensitive or deeper skin tones?",
+        "a": "Yes, with the right choices. We favor gentler acids like mandelic for sensitive skin and Fitzpatrick IV to VI, and we prepare the skin beforehand if a series is planned."
+      },
+      {
+        "q": "Can I have one before an event?",
+        "a": "Yes, book about a week before. That leaves time for any dryness to settle while skin still looks its brightest."
+      },
+      {
+        "q": "How is this different from a chemical peel?",
+        "a": "A brightening facial combines exfoliation, a gentle peel and serums in one appointment with little or no downtime. A standalone moderate peel works deeper and usually brings a few days of flaking."
+      },
+      {
+        "q": "How many will I need?",
+        "a": "One facial gives an immediate glow. For a more even look to tone, plan on three to six, about four weeks apart, with daily sunscreen in between."
+      },
+      {
+        "q": "Where can I get a brightening facial near Dana Point or San Juan Capistrano?",
+        "a": "At Skin Restore, 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano. Appointments are Tuesday to Saturday, 9am to 6pm, and booking ahead is required. Saturday appointments are booked by phone."
+      }
+    ],
+    "related": [
+      "chemical-peels",
+      "biorepeel",
+      "diamondglow"
     ]
   },
   {
