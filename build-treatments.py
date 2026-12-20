@@ -45,8 +45,8 @@ META = {
         alt='A sterile blade held at an angle against the jawline during a dermaplaning treatment',
         desc='Dermaplaning in San Clemente and Orange County. Removes dead skin and fine vellus hair for a smooth, bright finish. Standalone treatment or add-on.'),
     'chemical-peels': dict(
-        name='Chemical Peels', image='chemical-peel.jpg', service='Chemical peel',
-        alt='A client resting during a chemical peel appointment at Skin Restore, San Clemente',
+        name='Chemical Peels', image='chemical-peels-skin-restore.jpg', service='Chemical peel',
+        alt='Skin Restore Chemical Peels, San Clemente',
         desc='Mild to moderate chemical peels in San Clemente for tone, texture and pigmentation — customized to your skin by a licensed esthetician.'),
     'teen-facial': dict(
         name='Teen Facial', image='teen-facial.jpg', service='Teen facial',
