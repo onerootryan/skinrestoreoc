@@ -103,12 +103,12 @@ const fullTitle = title.includes('Skin Restore') ? title : `${title} | Skin Rest
           var a = e.target.closest && e.target.closest('a[href]');
           if (!a) return;
           var href = a.getAttribute('href') || '';
-          if (/book\.squareup\.com|^\/book\b/.test(href)) fbq('track', 'Schedule');
-          else if (/^tel:/.test(href)) fbq('track', 'Contact');
+          if (/book\.squareup\.com|^\/book\b/.test(href)) fbq('track', 'Lead', { content_name: 'book_click' });
+          else if (/^tel:/.test(href)) fbq('track', 'Contact', { content_name: 'phone_click' });
         });
         document.addEventListener('submit', function (e) {
           var f = e.target;
-          if (f && f.getAttribute && f.getAttribute('name') === 'contact') fbq('track', 'Lead');
+          if (f && f.getAttribute && f.getAttribute('name') === 'contact') fbq('track', 'Contact', { content_name: 'contact_form' });
         });
       </script>
     )}

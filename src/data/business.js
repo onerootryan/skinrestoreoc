@@ -87,9 +87,10 @@ export const business = {
   // Meta (Facebook/Instagram) pixel for the spa's own ad account, never the
   // Skin Restore Rx pixel. Leave blank and the pixel doesn't load. Paste the
   // spa pixel's numeric ID and every page sends PageView plus these events:
-  //   Schedule  a click on any Book button or /book link (Square Appointments)
-  //   Contact   a click on the phone number (tel: link)
-  //   Lead      a sent contact form
+  //   Lead     a click on any Book button or /book link (Square Appointments);
+  //            a click, not a confirmed booking, so not Schedule or Purchase
+  //   Contact  a click on the phone number (content_name phone_click) or a
+  //            sent contact form (content_name contact_form)
   metaPixelId: '',
 
   appointmentOnly: true,
