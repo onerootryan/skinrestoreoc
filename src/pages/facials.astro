@@ -15,10 +15,6 @@ const choices = [
     when: 'You have an event coming up and want skin to look firmer, calmer and less puffy.' },
   { href: '/biorepeel', name: 'BioRePeel',
     when: 'You want the renewal of a stronger peel without a week of visible flaking.' },
-  { href: '/acne-facial', name: 'Acne Facial',
-    when: 'Your skin is oily, congested or breakout-prone and you want pores properly cleared.' },
-  { href: '/brightening-facial', name: 'Brightening Facial',
-    when: 'Dullness, sun spots or uneven-looking tone are the main concern.' },
   { href: '/dermaplaning', name: 'DermaPlane',
     when: 'Texture and peach fuzz bother you, or makeup does not sit smoothly.' },
   { href: '/chemical-peels', name: 'Chemical Peels',
@@ -31,6 +27,12 @@ const choices = [
     when: 'A teenager needs a professional clean-up and a simple routine to follow at home.' },
 ];
 
+// Concern guides: point to the existing facials above, not extra treatments.
+const guides = [
+  { href: '/acne-facial', name: 'Breakout-prone skin', when: 'Which of these facials suit oily, congested skin.' },
+  { href: '/brightening-facial', name: 'Dull skin and uneven tone', when: 'Which of these facials suit dullness and sun spots.' },
+];
+
 const faqs = [
   { q: 'Which facial should I book for my first visit?',
     a: 'If you are unsure, book DiamondGlow or a consultation. Demi looks at your skin first and will suggest a different treatment on the day if another one suits you better.' },
@@ -41,7 +43,7 @@ const faqs = [
   { q: 'Will I see the same person each time?',
     a: 'Yes. Every treatment is performed by Demi Broughton, a licensed esthetician with 17 years of experience.' },
   { q: 'Which facial is best for breakouts or sun spots?',
-    a: 'For oily, congested or breakout-prone skin, book the acne facial. For dullness, sun spots and uneven-looking tone, book the brightening facial. Demi confirms the choice once she has seen your skin.' },
+    a: 'For oily, congested or breakout-prone skin, DiamondGlow with a clarifying serum or a clarifying or mandelic peel usually suits best. For dullness, sun spots and uneven-looking tone, DiamondGlow, a chemical peel or BioRePeel. Demi confirms the choice once she has seen your skin.' },
   { q: 'Do you offer facials near Dana Point and San Juan Capistrano?',
     a: 'Yes. Skin Restore is in San Clemente, about ten minutes from Dana Point and San Juan Capistrano, and sees clients from across South Orange County, including Laguna Niguel and Rancho Mission Viejo.' },
   { q: 'Where are you located?',
@@ -51,7 +53,7 @@ const faqs = [
 const service = {
   name: 'Facials',
   type: 'Facial treatment',
-  description: 'Facials in San Clemente, CA, performed by a licensed esthetician: DiamondGlow, oxygen and cryo facials, BioRePeel, acne and brightening facials, dermaplaning, chemical peels, RF skin tightening and teen facials.',
+  description: 'Facials in San Clemente, CA, performed by a licensed esthetician: DiamondGlow, oxygen and cryo facials, BioRePeel, dermaplaning, chemical peels, RF skin tightening and teen facials.',
 };
 ---
 <Base
@@ -111,6 +113,17 @@ const service = {
           </li>
         ))}
       </ul>
+      <p class="lead guides__lead">Choosing by concern?</p>
+      <ul class="tlist">
+        {guides.map((c) => (
+          <li class="tlist__item">
+            <a class="tlist__link" href={c.href}>
+              <h3 class="tlist__name">{c.name}</h3>
+              <p class="tlist__line">{c.when}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
@@ -156,6 +169,7 @@ const service = {
 </Base>
 
 <style>
+  .guides__lead { margin-top: var(--s-7); }
   .crumbs { padding-top: var(--s-5); font-size: var(--t-xs); color: var(--ink-40); display: flex; gap: var(--s-2); }
   .crumbs a { color: var(--ink-70); text-decoration: none; }
   .crumbs a:hover { color: var(--marine); text-decoration: underline; }
