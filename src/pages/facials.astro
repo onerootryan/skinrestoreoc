@@ -26,7 +26,7 @@ const choices = [
 
 const faqs = [
   { q: 'Which facial should I book for my first visit?',
-    a: 'If you are unsure, book DiamondGlow. Demi looks at your skin first and will suggest a different treatment on the day if another one suits you better.' },
+    a: 'If you are unsure, book DiamondGlow. Demi looks at your skin first and will suggest a different treatment on the day if another one suits you better. If you would rather talk first, new clients can book a free 30-minute consultation.' },
   { q: 'Is there downtime after a facial?',
     a: 'Most of our facials have none, and you can go straight back to your day. Chemical peels and micro channeling can mean a few days of flaking or redness; you will be told before the treatment starts.' },
   { q: 'How often should I get a facial?',
@@ -117,8 +117,9 @@ const service = {
       ))}
     </ul>
     <p>
-      Not sure which one you need? Call <a href={b.phoneHref}>{b.phone}</a> and we'll
-      help you choose.
+      Not sure which one you need? New clients can
+      <a href={`${b.bookingUrl}/${b.bookingServices.consultation}`} target="_blank" rel="noopener">book a free 30-minute consultation</a>,
+      or call <a href={b.phoneHref}>{b.phone}</a> and we'll help you choose.
     </p>
   </section>
 

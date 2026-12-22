@@ -39,6 +39,7 @@ export const business = {
   // removed in Square, Square falls back to the full menu. Chemical peels are left
   // out on purpose: there are several peels, so that page opens the full menu.
   bookingServices: {
+    consultation: 'ZIA4HGT6RBRIQ6FSR2P53SWE', // free 30 minutes, new clients; online since Dec 22, 2026
     'signature-facial': 'U36PP45XEHVXDJZKOXF63FCS', // DiamondGlow + BREEZE Signature Facial
     diamondglow: 'HL5HBVEDDTE56N4P7Z7NY4KS',
     'oxygen-facial': 'O2D6GIGEK46YYSFX5U5DHHUD',
