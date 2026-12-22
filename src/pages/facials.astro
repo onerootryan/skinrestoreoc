@@ -117,10 +117,11 @@ const service = {
       ))}
     </ul>
     <p>
-      Not sure which one you need? New clients can
+      Not sure which one you need? New clients can{' '}
       <a href={`${b.bookingUrl}/${b.bookingServices.consultation}`} target="_blank" rel="noopener">book a free 30-minute consultation</a>,
       or call <a href={b.phoneHref}>{b.phone}</a> and we'll help you choose.
     </p>
+    <p>{b.bookingPolicy}</p>
   </section>
 
   <section class="section--wash">

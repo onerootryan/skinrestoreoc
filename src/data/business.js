@@ -50,6 +50,9 @@ export const business = {
     'teen-facial': 'JOVO2EGI3BRI5BEZABA5IWVP',
     biorepeel: '2X7RPJ5SNNS6V7Q55XTYL7PP',
   },
+  // Matches the cancellation settings in Square (card required since Dec 22, 2026).
+  // Applies to every online booking, including the free consultation.
+  bookingPolicy: "A card is required to book online. It is not charged when you book. A $50 fee may apply to missed appointments and to cancellations or changes made with less than 48 hours' notice.",
   // Turns on the Shop link in the nav, the footer, and the homepage product
   // section, all at once. Switched on Nov 13, 2026, ahead of the Skin Restore Rx
   // launch on Nov 15 (Ryan's call: visitors see the coming-soon page until the

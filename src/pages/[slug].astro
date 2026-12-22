@@ -67,6 +67,7 @@ const review = reviews[reviewFor[t.slug] ?? 'amy'];
             </ul>
             {!cost.price && <p>The price depends on the plan for your skin. Call <a href={b.phoneHref}>{b.phone}</a> for a quote before you book.</p>}
             {cost.from && <p>The price and length depend on which peel suits your skin. Each one is listed on the booking page.</p>}
+            <p>{b.bookingPolicy}</p>
           </div>
         </section>
       )}
