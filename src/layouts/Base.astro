@@ -9,7 +9,7 @@ const ga4Id = business.ga4Id ?? '';
 // One gtag.js load serves both Google Ads and GA4.
 const tagId = ads.id || ga4Id;
 
-const { title, description, service, faqs, article, blog, ogImage: ogImageProp, ogType = 'website', overlayNav = false, noindex = false } = Astro.props;
+const { title, description, service, faqs, article, blog, ogImage: ogImageProp, ogType = 'website', overlayNav = false, bookService, noindex = false } = Astro.props;
 const ogImage = ogImageProp ?? '/images/waiting-room.jpg';
 // Build output is .html files, but the public URLs are extensionless.
 // Strip .html and index so canonicals point at the real URL.
@@ -92,7 +92,7 @@ const fullTitle = title.includes('Skin Restore') ? title : `${title} | Skin Rest
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <Nav overlay={overlayNav} />
+    <Nav overlay={overlayNav} bookService={bookService} />
     <main id="main">
       <slot />
     </main>

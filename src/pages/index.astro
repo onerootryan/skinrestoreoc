@@ -9,14 +9,15 @@ import Review from '../components/Review.astro';
 // Product section deep links into Skin Restore RX (tagged so RX can see this traffic)
 const rx = (path) => `https://www.skinrestorerx.com${path}?utm_source=skinrestoreoc&utm_medium=referral`;
 
-// Three signature treatments, showcased with photos (swap freely)
+// Three signature treatments, showcased with photos (swap freely). Chosen from what
+// clients book most in Square (Nov 22 to Dec 22, 2026).
 const signature = [
-  { href: '/diamondglow', name: 'DiamondGlow', img: 'diamondglow.jpg',
-    line: 'Exfoliate, extract and infuse in a single pass. Brighter skin walking out the door, with no downtime.' },
-  { href: '/microchanneling', name: 'Micro Channeling', img: 'microchanneling.jpg',
-    line: 'Also called nano needling — stimulates your own collagen for firmer skin and smoother texture. Results build over a series.' },
-  { href: '/biorepeel', name: 'BioRePeel', img: 'biorepeel.jpg',
-    line: 'The renewal of a TCA-strength peel, with minimal visible peeling. Keep your plans.' },
+  { href: '/diamondglow', service: 'signature-facial', name: 'DiamondGlow + BREEZE', img: 'diamondglow.jpg',
+    line: 'Our signature facial. 3-in-1 technology exfoliates, extracts and infuses a targeted serum, then BREEZE cryo oxygen restores hydration to dull, dehydrated skin. No downtime.' },
+  { href: '/dermaplaning', service: 'dermaplaning', name: 'DermaPlane', img: 'dermaplane.jpg',
+    line: 'Removes dead surface cells and fine vellus hair. Skin looks smoother and brighter, and skincare absorbs better.' },
+  { href: '/chemical-peels', service: 'chemical-peels', name: 'Chemical Peels', img: 'chemical-peel-gauze.jpg',
+    line: 'Mild to moderate peels for tone, texture and pigmentation, customized to your skin.' },
 ];
 const mapsUrl = 'https://www.google.com/maps/search/?api=1&query=' +
   encodeURIComponent(`${b.street}, ${b.city}, ${b.region} ${b.postal}`);
@@ -105,7 +106,7 @@ const treatments = [
           <p class="sig__line">{t.line}</p>
           <div class="sig__actions">
             <a class="sig__more" href={t.href}>Learn more</a>
-            <BookButton label="Book" quiet />
+            <BookButton label="Book" quiet service={t.service} />
           </div>
         </article>
       ))}

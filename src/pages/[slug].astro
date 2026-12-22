@@ -21,10 +21,11 @@ const related = (t.related.length ? t.related : fallback).slice(0, 3).map((s) =>
 const service = { name: t.name, type: t.serviceType, description: t.description };
 
 // Optional client review per treatment — add a key from src/data/reviews.js
+// (pages without their own show Amy's, which is about the visit, not one treatment)
 const reviewFor = { diamondglow: 'carson' };
-const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
+const review = reviews[reviewFor[t.slug] ?? 'amy'];
 ---
-<Base title={t.title} description={t.description} service={service} faqs={t.faqs}>
+<Base title={t.title} description={t.description} service={service} faqs={t.faqs} bookService={t.slug}>
   <nav class="page crumbs" aria-label="Breadcrumb">
     <a href="/treatments">Treatments</a><span aria-hidden="true">/</span><span>{t.name}</span>
   </nav>
@@ -35,7 +36,7 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
       <h1>{t.h1}</h1>
       <div class="intro__body prose" set:html={t.intro} />
       <div class="cta-row">
-        <BookButton label={`Book ${t.name}`} />
+        <BookButton label={`Book ${t.name}`} service={t.slug} />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
       <div class="intro__appt"><ApptOnly /></div>
@@ -59,7 +60,7 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
       <div class="side">
         <p class="side__name">{t.name}</p>
         <p class="side__line">Pricing is confirmed at consultation.</p>
-        <BookButton label="Book an appointment" />
+        <BookButton label="Book an appointment" service={t.slug} />
         <a class="tel side__tel" href={b.phoneHref}>{b.phone}</a>
         <p class="side__meta">
           <strong>{b.hoursNote}</strong><br />{b.hoursDisplay}<br />{b.saturdayNote}<br />{b.street}, {b.city}
@@ -111,7 +112,7 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
       <h2>Book {t.name}</h2>
       <ApptOnly tone="light" />
       <div class="cta-row">
-        <BookButton label="Book an appointment" tone="light" />
+        <BookButton label="Book an appointment" tone="light" service={t.slug} />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
     </div>
