@@ -18,7 +18,10 @@ const bySlug = Object.fromEntries(treatments.map((x) => [x.slug, x]));
 const fallback = ['diamondglow', 'dermaplaning', 'microchanneling'].filter((s) => s !== t.slug);
 const related = (t.related.length ? t.related : fallback).slice(0, 3).map((s) => bySlug[s]).filter(Boolean);
 
-const service = { name: t.name, type: t.serviceType, description: t.description };
+// Guide pages (t.guide) explain which existing facials suit a concern; they are not
+// services of their own, so they get no Service schema and link back to /facials.
+const service = t.guide ? undefined : { name: t.name, type: t.serviceType, description: t.description };
+const bookLabel = t.guide ? 'Book a facial' : `Book ${t.name}`;
 
 // Optional client review per treatment — add a key from src/data/reviews.js
 const reviewFor = { diamondglow: 'carson' };
@@ -26,7 +29,9 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
 ---
 <Base title={t.title} description={t.description} service={service} faqs={t.faqs}>
   <nav class="page crumbs" aria-label="Breadcrumb">
-    <a href="/treatments">Treatments</a><span aria-hidden="true">/</span><span>{t.name}</span>
+    {t.guide
+      ? <><a href="/facials">Facials</a><span aria-hidden="true">/</span><span>{t.name}</span></>
+      : <><a href="/treatments">Treatments</a><span aria-hidden="true">/</span><span>{t.name}</span></>}
   </nav>
 
   <section class="page intro">
@@ -35,7 +40,7 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
       <h1>{t.h1}</h1>
       <div class="intro__body prose" set:html={t.intro} />
       <div class="cta-row">
-        <BookButton label={`Book ${t.name}`} />
+        <BookButton label={bookLabel} />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
       <div class="intro__appt"><ApptOnly /></div>
@@ -57,7 +62,7 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
 
     <aside class="body__side" aria-label="Book this treatment">
       <div class="side">
-        <p class="side__name">{t.name}</p>
+        <p class="side__name">{t.guide ? 'Book a facial' : t.name}</p>
         <p class="side__line">Pricing is confirmed at consultation.</p>
         <BookButton label="Book an appointment" />
         <a class="tel side__tel" href={b.phoneHref}>{b.phone}</a>
@@ -92,7 +97,7 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
 
   {related.length > 0 && (
     <section class="section page">
-      <h2>Often paired with</h2>
+      <h2>{t.guide ? 'The facials mentioned here' : 'Often paired with'}</h2>
       <ul class="rel">
         {related.map((r) => (
           <li>
@@ -108,7 +113,7 @@ const review = reviewFor[t.slug] ? reviews[reviewFor[t.slug]] : null;
 
   <section class="section--dark">
     <div class="page section closer">
-      <h2>Book {t.name}</h2>
+      <h2>{t.guide ? 'Book a facial in San Clemente' : `Book ${t.name}`}</h2>
       <ApptOnly tone="light" />
       <div class="cta-row">
         <BookButton label="Book an appointment" tone="light" />
