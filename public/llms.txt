@@ -16,8 +16,6 @@ Serving: San Clemente, Dana Point, San Juan Capistrano, Laguna Niguel, Orange Co
 - [BREEZE Cryo Oxygen](https://www.skinrestoreoc.com/oxygen-facial): needle-free hydroporation with lymphatic drainage and nutrient infusion.
 - [Cool Restore Cryo](https://www.skinrestoreoc.com/cryo-facial): controlled cryo cooling to firm, de-puff and calm.
 - [Teen Facial](https://www.skinrestoreoc.com/teen-facial): facial for teenage skin with professional extractions.
-- [Acne Facial](https://www.skinrestoreoc.com/acne-facial): deep cleansing, extractions and a clarifying peel for oily, congested, breakout-prone skin.
-- [Brightening Facial](https://www.skinrestoreoc.com/brightening-facial): exfoliation, a brightening peel and serums for dullness, sun spots and uneven-looking tone.
 - [DermaPlane](https://www.skinrestoreoc.com/dermaplaning): physical exfoliation of dead skin and vellus hair.
 - [BioRePeel](https://www.skinrestoreoc.com/biorepeel): 35% TCA biphasic peel with minimal visible peeling.
 - [Chemical Peels](https://www.skinrestoreoc.com/chemical-peels): peel menu (mild, moderate, clarifying, mandelic, BioRePeel) in San Clemente for Dana Point, San Juan Capistrano and South Orange County.
@@ -25,6 +23,8 @@ Serving: San Clemente, Dana Point, San Juan Capistrano, Laguna Niguel, Orange Co
 ## Pages
 - [Treatments](https://www.skinrestoreoc.com/treatments): full treatment menu
 - [Facials in San Clemente](https://www.skinrestoreoc.com/facials): guide to choosing a facial
+- [Facials for breakout-prone skin](https://www.skinrestoreoc.com/acne-facial): which existing facials suit oily, congested skin (not a separate treatment)
+- [Facials for dull skin and uneven tone](https://www.skinrestoreoc.com/brightening-facial): which existing facials suit dullness and sun spots (not a separate treatment)
 - [About](https://www.skinrestoreoc.com/about): practitioner background and credentials
 - [Contact](https://www.skinrestoreoc.com/contact): location, hours, booking
 
