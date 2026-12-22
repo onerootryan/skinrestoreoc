@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BookButton from '../components/BookButton.astro';
 import ApptOnly from '../components/ApptOnly.astro';
 import { business as b } from '../data/business.js';
+import { prices, priceLine } from '../data/prices.js';
 
 const treatments = [
   { href: '/diamondglow', name: 'DiamondGlow',
@@ -68,7 +69,10 @@ const alsoAvailable = [
           <li class="tlist__item">
             <a class="tlist__link" href={t.href}>
               <h3 class="tlist__name">{t.name}</h3>
-              <p class="tlist__line">{t.line}</p>
+              <div>
+                <p class="tlist__line">{t.line}</p>
+                <p class="tlist__price">{priceLine(prices[t.href.slice(1)])}</p>
+              </div>
             </a>
           </li>
         ))}
@@ -83,6 +87,7 @@ const alsoAvailable = [
         <li class="alist__item">
           <h3 class="alist__name">{a.name}</h3>
           <p class="alist__line">{a.line}</p>
+          {a.service && <p class="alist__price">{priceLine(prices[a.service])}</p>}
           {a.service && <p class="alist__book"><a href={`${b.bookingUrl}/${b.bookingServices[a.service]}`} target="_blank" rel="noopener">Book the {a.name}</a></p>}
         </li>
       ))}
@@ -148,6 +153,7 @@ const alsoAvailable = [
   .alist__name { font-size: var(--t-base); font-weight: 400; margin-bottom: var(--s-2); }
   .alist__line { font-size: var(--t-sm); color: var(--ink-70); margin: 0; }
 
+  .tlist__price, .alist__price { font-size: var(--t-sm); color: var(--marine); margin: var(--s-2) 0 0; }
   .alist__book { font-size: var(--t-sm); margin: var(--s-2) 0 0; }
 
   .cta-row { display: flex; align-items: center; gap: var(--s-5); flex-wrap: wrap; margin-top: var(--s-6); }

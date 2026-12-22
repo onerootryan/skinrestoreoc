@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BookButton from '../components/BookButton.astro';
 import ApptOnly from '../components/ApptOnly.astro';
 import { business as b } from '../data/business.js';
+import { prices, priceLine } from '../data/prices.js';
 
 // A starting point for "facial near me" searches: helps a first-time client
 // pick a facial, then hands off to the individual treatment pages.
@@ -110,9 +111,14 @@ const service = {
       <li>Simple aftercare advice and, if useful, a plan for your next visits.</li>
     </ul>
     <h2>Pricing</h2>
+    <ul>
+      {choices.map((c) => (
+        <li><a href={c.href}>{c.name}</a>: {priceLine(prices[c.href.slice(1)])}</li>
+      ))}
+    </ul>
     <p>
-      Pricing is confirmed at your consultation, once the treatment and any add-ons are
-      agreed. Call <a href={b.phoneHref}>{b.phone}</a> to talk it through.
+      Not sure which one you need? Call <a href={b.phoneHref}>{b.phone}</a> and we'll
+      help you choose.
     </p>
   </section>
 
