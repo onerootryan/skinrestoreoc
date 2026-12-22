@@ -14,6 +14,8 @@ const treatments = [
   { href: '/oxygen-facial', label: 'BREEZE Cryo Oxygen' },
   { href: '/cryo-facial', label: 'Cool Restore Cryo' },
   { href: '/teen-facial', label: 'Teen Facial' },
+  { href: '/acne-facial', label: 'Acne Facial' },
+  { href: '/brightening-facial', label: 'Brightening Facial' },
   { href: '/dermaplaning', label: 'DermaPlane' },
   { href: '/chemical-peels', label: 'Chemical Peels' },
   { href: '/biorepeel', label: 'BioRePeel' },
@@ -36,7 +38,7 @@ const treatments = [
         <summary>Treatments</summary>
         <div class="nav__ddmenu">
           <a class="nav__ddall" href="/treatments" aria-current={path === '/treatments' ? 'page' : undefined}>All treatments</a>
-          <a href="/facials" aria-current={path === '/facials' ? 'page' : undefined}>Facials: where to start</a>
+          <a href="/facials" aria-current={path === '/facials' ? 'page' : undefined}>Facials in San Clemente</a>
           {treatments.map((t) => (
             <a href={t.href} aria-current={path === t.href ? 'page' : undefined}>{t.label}</a>
           ))}

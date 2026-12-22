@@ -20,6 +20,11 @@ const fallback = ['diamondglow', 'dermaplaning', 'microchanneling'].filter((s) =
 const related = (t.related.length ? t.related : fallback).slice(0, 3).map((s) => bySlug[s]).filter(Boolean);
 
 const cost = prices[t.slug];
+// Pages with no price have no service of their own in Square (acne and brightening
+// facials), so their buttons open the free consultation instead of the full menu.
+const book = cost
+  ? { service: t.slug, main: `Book ${t.name}`, side: 'Book an appointment' }
+  : { service: 'consultation', main: 'Book a free consultation', side: 'Free consultation' };
 const service = { name: t.name, type: t.serviceType, description: t.description, price: cost?.price, priceFrom: cost?.from };
 
 // Optional client review per treatment — add a key from src/data/reviews.js
@@ -27,7 +32,7 @@ const service = { name: t.name, type: t.serviceType, description: t.description,
 const reviewFor = { diamondglow: 'carson' };
 const review = reviews[reviewFor[t.slug] ?? 'amy'];
 ---
-<Base title={t.title} description={t.description} service={service} faqs={t.faqs} bookService={t.slug}>
+<Base title={t.title} description={t.description} service={service} faqs={t.faqs} bookService={book.service}>
   <nav class="page crumbs" aria-label="Breadcrumb">
     <a href="/treatments">Treatments</a><span aria-hidden="true">/</span><span>{t.name}</span>
   </nav>
@@ -39,7 +44,7 @@ const review = reviews[reviewFor[t.slug] ?? 'amy'];
       <div class="intro__body prose" set:html={t.intro} />
       {cost && <p class="intro__price">{priceLine(cost)}</p>}
       <div class="cta-row">
-        <BookButton label={`Book ${t.name}`} service={t.slug} />
+        <BookButton label={book.main} service={book.service} />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
       <div class="intro__appt"><ApptOnly /></div>
@@ -71,13 +76,22 @@ const review = reviews[reviewFor[t.slug] ?? 'amy'];
           </div>
         </section>
       )}
+      {!cost && (
+        <section class="block">
+          <h2>Pricing</h2>
+          <div class="prose">
+            <p>The price depends on the plan for your skin. New clients can <a href={`${b.bookingUrl}/${b.bookingServices.consultation}`} target="_blank" rel="noopener">book a free 30-minute consultation</a>, or call <a href={b.phoneHref}>{b.phone}</a> for a quote.</p>
+            <p>{b.bookingPolicy}</p>
+          </div>
+        </section>
+      )}
     </article>
 
     <aside class="body__side" aria-label="Book this treatment">
       <div class="side">
         <p class="side__name">{t.name}</p>
         {cost && <p class="side__line">{priceLine(cost)}</p>}
-        <BookButton label="Book an appointment" service={t.slug} />
+        <BookButton label={book.side} service={book.service} />
         <a class="tel side__tel" href={b.phoneHref}>{b.phone}</a>
         <p class="side__meta">
           <strong>{b.hoursNote}</strong><br />{b.hoursDisplay}<br />{b.saturdayNote}<br />{b.street}, {b.city}
@@ -129,7 +143,7 @@ const review = reviews[reviewFor[t.slug] ?? 'amy'];
       <h2>Book {t.name}</h2>
       <ApptOnly tone="light" />
       <div class="cta-row">
-        <BookButton label="Book an appointment" tone="light" service={t.slug} />
+        <BookButton label={cost ? book.side : book.main} tone="light" service={book.service} />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
     </div>
