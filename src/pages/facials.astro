@@ -10,13 +10,21 @@ const choices = [
   { href: '/diamondglow', name: 'DiamondGlow',
     when: 'You want brighter, cleaner-looking skin with no downtime, or you are not sure where to start.' },
   { href: '/oxygen-facial', name: 'BREEZE Cryo Oxygen',
-    when: 'Your skin feels dry, tired or dull and you want a calm, hydrating treatment.' },
+    when: 'Your skin feels dry, tired or dull and you want a calm, hydrating facial.' },
   { href: '/cryo-facial', name: 'Cool Restore Cryo',
     when: 'You have an event coming up and want skin to look firmer, calmer and less puffy.' },
+  { href: '/biorepeel', name: 'BioRePeel',
+    when: 'You want the renewal of a stronger peel without a week of visible flaking.' },
+  { href: '/acne-facial', name: 'Acne Facial',
+    when: 'Your skin is oily, congested or breakout-prone and you want pores properly cleared.' },
+  { href: '/brightening-facial', name: 'Brightening Facial',
+    when: 'Dullness, sun spots or uneven-looking tone are the main concern.' },
   { href: '/dermaplaning', name: 'DermaPlane',
     when: 'Texture and peach fuzz bother you, or makeup does not sit smoothly.' },
   { href: '/chemical-peels', name: 'Chemical Peels',
-    when: 'Uneven tone, dark spots or rough texture are the main concern.' },
+    when: 'You want a peel chosen for your skin, from mild maintenance to moderate.' },
+  { href: '/microchanneling', name: 'Micro Channeling',
+    when: 'You are looking at microneedling and want smoother, firmer-looking skin over a series.' },
   { href: '/rf-skin-tightening', name: 'Wonder Touch RF',
     when: 'Skin has started to look less firm along the jaw, cheeks or neck.' },
   { href: '/teen-facial', name: 'Teen Facial',
@@ -32,6 +40,10 @@ const faqs = [
     a: 'Every four to six weeks suits most people, because that is roughly how long skin takes to renew its surface. Some treatments, like peels and RF, work best as a short series.' },
   { q: 'Will I see the same person each time?',
     a: 'Yes. Every treatment is performed by Demi Broughton, a licensed esthetician with 17 years of experience.' },
+  { q: 'Which facial is best for breakouts or sun spots?',
+    a: 'For oily, congested or breakout-prone skin, book the acne facial. For dullness, sun spots and uneven-looking tone, book the brightening facial. Demi confirms the choice once she has seen your skin.' },
+  { q: 'Do you offer facials near Dana Point and San Juan Capistrano?',
+    a: 'Yes. Skin Restore is in San Clemente, about ten minutes from Dana Point and San Juan Capistrano, and sees clients from across South Orange County, including Laguna Niguel and Rancho Mission Viejo.' },
   { q: 'Where are you located?',
     a: 'At 312 Avenida de la Estrella in San Clemente, about ten minutes from Dana Point and San Juan Capistrano. Appointments are Tuesday to Saturday, 9am to 6pm, and booking ahead is required. Saturday appointments are booked by phone.' },
 ];
@@ -39,7 +51,7 @@ const faqs = [
 const service = {
   name: 'Facials',
   type: 'Facial treatment',
-  description: 'Facials in San Clemente, CA, performed by a licensed esthetician: DiamondGlow, oxygen and cryo facials, dermaplaning, chemical peels, RF skin tightening and teen facials.',
+  description: 'Facials in San Clemente, CA, performed by a licensed esthetician: DiamondGlow, oxygen and cryo facials, BioRePeel, acne and brightening facials, dermaplaning, chemical peels, RF skin tightening and teen facials.',
 };
 ---
 <Base
@@ -49,13 +61,13 @@ const service = {
   faqs={faqs}
 >
   <nav class="page crumbs" aria-label="Breadcrumb">
-    <a href="/treatments">Treatments</a><span aria-hidden="true">/</span><span>Facials</span>
+    <a href="/treatments">Treatments</a><span aria-hidden="true">/</span><span>Facials in San Clemente</span>
   </nav>
 
   <section class="page intro">
     <div class="intro__text">
       <p class="intro__loc">{b.city}, CA</p>
-      <h1>Facials</h1>
+      <h1>Facials in San Clemente</h1>
       <div class="intro__body prose">
         <p>A facial here starts with a close look at your skin, not a menu.</p>
         <p>
@@ -65,9 +77,9 @@ const service = {
           different for two people.
         </p>
         <p>
-          Skin Restore is in San Clemente and sees clients from
-          <a href="/facials-dana-point">Dana Point</a>, San Juan Capistrano and
-          <a href="/facials-laguna-niguel">Laguna Niguel</a>.
+          Skin Restore is in San Clemente and sees clients from{' '}
+          <a href="/facials-dana-point">Dana Point</a>, San Juan Capistrano,{' '}
+          <a href="/facials-laguna-niguel">Laguna Niguel</a> and across South Orange County.
         </p>
       </div>
       <div class="cta-row">
