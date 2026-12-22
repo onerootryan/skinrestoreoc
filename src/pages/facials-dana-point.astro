@@ -1,0 +1,72 @@
+---
+import TownPage from '../components/TownPage.astro';
+
+// Angle: close by, and skin that spends a lot of time in sun, salt and wind.
+const choices = [
+  { href: '/oxygen-facial', name: 'BREEZE Cryo Oxygen',
+    line: 'For dull, dehydrated, lackluster skin. Pressurized oxygen and cooling infuse serums for hydration, with nothing abrasive touching your face.' },
+  { href: '/cryo-facial', name: 'Cool Restore Cryo',
+    line: 'Controlled cooling that calms the look of redness and puffiness, with no downtime.' },
+  { href: '/diamondglow', name: 'DiamondGlow',
+    line: '3-in-1 technology that exfoliates, extracts and infuses a serum. A good choice when sunscreen and salt have left skin feeling congested.' },
+  { href: '/chemical-peels', name: 'Chemical Peels',
+    line: 'For uneven tone and dark spots. Best timed for a stretch when you can stay out of strong sun, because freshly peeled skin burns easily.' },
+];
+
+const faqs = [
+  { q: 'How far is Skin Restore from Dana Point?',
+    a: 'About 6 miles. The spa is at 312 Avenida de la Estrella in downtown San Clemente, usually a 10 to 15 minute drive from Dana Point.' },
+  { q: 'Can I have a facial if I am sunburned?',
+    a: 'Please wait until the burn has fully settled. Exfoliating or peeling burned skin can make irritation worse. Call (949) 545-7919 and we will move your appointment.' },
+  { q: 'Can I go to the beach or surf after a facial?',
+    a: 'Give your skin the rest of the day off from strong sun, salt water and heavy sweating, and wear sunscreen afterward. After a chemical peel you will need to avoid the sun for longer, and Demi will tell you how long for your peel.' },
+  { q: 'Which facial suits dry, sun-exposed skin?',
+    a: 'BREEZE Cryo Oxygen is usually the place to start, because it focuses on hydration. Demi looks at your skin first and will suggest another treatment if it suits you better.' },
+];
+---
+<TownPage
+  town="Dana Point"
+  title="Facials Near Dana Point, CA | Skin Restore"
+  description="Facials about 6 miles from Dana Point, at Skin Restore in San Clemente. Hydrating, cooling and brightening treatments for skin that sees sun, salt and wind."
+  h1="Facials near Dana Point"
+  image={{ src: '/images/storefront-sunset.jpg', alt: 'Avenida de la Estrella at sunset in San Clemente, with the Skin Restore sign', width: 1170, height: 1519 }}
+  choicesTitle="Good choices for coastal skin"
+  choicesLead="Start with how your skin feels right now. Demi will confirm the choice once she has seen it."
+  choices={choices}
+  review="amy"
+  faqs={faqs}
+>
+  <Fragment slot="intro">
+    <p>Skin care for people who spend their days outside, about 6 miles away.</p>
+    <p>
+      Mornings on the water, walks along the headlands and weekends at the beach all add
+      up on your skin. Skin Restore is a short drive south in San Clemente, where every
+      facial is performed by Demi Broughton, a licensed esthetician with 17 years of
+      experience.
+    </p>
+  </Fragment>
+
+  <h2>What sun, salt and wind do to skin</h2>
+  <p>
+    Wind and salt water can leave the surface dehydrated and rough. Regular sun exposure
+    shows up as uneven tone, dark spots and a loss of firmness. Daily sunscreen, applied
+    generously and often, can also leave skin feeling congested if it isn't cleansed off
+    properly at night.
+  </p>
+  <p>
+    The answer is rarely the strongest treatment. Skin that is already dry or irritated
+    usually needs hydration and calming first, then exfoliation once the skin barrier has
+    settled. That order is what your first appointment works out.
+  </p>
+  <h2>Timing a facial around your week</h2>
+  <ul>
+    <li><strong>Before an event:</strong> choose a treatment with no downtime, such as BREEZE, Cool Restore or DiamondGlow.</li>
+    <li><strong>After a sunny weekend:</strong> wait for any burn to settle, then book something hydrating.</li>
+    <li><strong>For dark spots:</strong> plan peels for the months you spend less time in strong sun.</li>
+  </ul>
+  <h2>Getting here from Dana Point</h2>
+  <p>
+    Head south to downtown San Clemente. It is about 6 miles and usually takes 10 to 15
+    minutes.
+  </p>
+</TownPage>
