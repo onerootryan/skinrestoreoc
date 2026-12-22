@@ -125,6 +125,18 @@
   force = true
 
 [[redirects]]
+  from = "/facials-dana-point.html"
+  to = "/facials-dana-point"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/facials-laguna-niguel.html"
+  to = "/facials-laguna-niguel"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/microchanneling.html"
   to = "/microchanneling"
   status = 301

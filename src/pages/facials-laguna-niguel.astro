@@ -1,0 +1,68 @@
+---
+import TownPage from '../components/TownPage.astro';
+
+// Angle: worth the drive. One esthetician who keeps your history, and visits
+// planned so a 12-mile trip counts.
+const choices = [
+  { href: '/diamondglow', name: 'DiamondGlow with BREEZE',
+    line: 'The most complete single visit, and the facial our clients book most. DiamondGlow exfoliates, extracts and infuses a serum, then BREEZE cryo oxygen adds hydration. Choose the DiamondGlow + BREEZE Signature Facial when you book.' },
+  { href: '/dermaplaning', name: 'DermaPlane',
+    line: 'Removes dead surface cells and fine vellus hair, so skin looks smoother and skincare absorbs better. It can stand alone or be added to another facial on the same trip.' },
+  { href: '/chemical-peels', name: 'Chemical Peels',
+    line: 'For uneven tone and texture. Peels work best as a planned series, so we set the dates together at your first visit.' },
+  { href: '/rf-skin-tightening', name: 'Wonder Touch',
+    line: 'A hands-on facial massage technique for skin that is losing elasticity and firmness. Results build over a series.' },
+];
+
+const faqs = [
+  { q: 'Does Skin Restore have a location in Laguna Niguel?',
+    a: 'No. There is one location, at 312 Avenida de la Estrella in downtown San Clemente, about 12 miles from Laguna Niguel. Most drives take 20 to 30 minutes, depending on traffic.' },
+  { q: 'Which facial should I book if I am driving from Laguna Niguel?',
+    a: 'For a first visit, the DiamondGlow + BREEZE Signature Facial covers the most in one appointment. Demi looks at your skin first and will suggest a different treatment on the day if another one suits you better.' },
+  { q: 'How often would I need to come back?',
+    a: 'Every four to six weeks suits most people. Peels and Wonder Touch are usually planned as a series with closer visits at the start. You will know the schedule before you commit to it.' },
+  { q: 'Can I come on a Saturday?',
+    a: 'Saturday appointments are by request. Call (949) 545-7919 and we will find a time. Tuesday to Friday appointments can be booked online.' },
+];
+---
+<TownPage
+  town="Laguna Niguel"
+  title="Facials Near Laguna Niguel, CA | Skin Restore"
+  description="Facials for Laguna Niguel clients at Skin Restore in San Clemente, about 12 miles away. The same licensed esthetician at every visit, with 17 years of experience."
+  h1="Facials near Laguna Niguel"
+  image={{ src: '/images/front-desk.jpg', alt: 'The front desk at Skin Restore in San Clemente', width: 1200, height: 1600 }}
+  choicesTitle="Treatments worth the drive"
+  choicesLead="These are the visits that do the most in one trip, or that reward a plan over several."
+  choices={choices}
+  review="kelly"
+  faqs={faqs}
+>
+  <Fragment slot="intro">
+    <p>One esthetician who knows your skin, about 12 miles down the road.</p>
+    <p>
+      There are plenty of places to get a facial in Laguna Niguel. People drive to
+      Skin Restore for something specific: every appointment is with Demi Broughton, a
+      licensed esthetician with 17 years of experience. Nobody hands you to a new
+      provider, and you never have to explain your skin from the beginning again.
+    </p>
+  </Fragment>
+
+  <h2>Why seeing the same person matters</h2>
+  <p>
+    Skin changes with the season, stress, hormones and age. An esthetician who saw you
+    last month can tell what has changed, what responded and what to leave alone. That
+    history is what lets a treatment be adjusted, instead of repeated.
+  </p>
+  <h2>How we make the trip count</h2>
+  <ul>
+    <li>Your first visit starts with a close look at your skin and an honest answer about what will help.</li>
+    <li>Where it suits your skin, treatments can be combined in one longer appointment.</li>
+    <li>If a series makes sense, we plan the dates up front so you can fit them around work and school runs.</li>
+    <li>You leave with simple aftercare to follow at home between visits.</li>
+  </ul>
+  <h2>Getting here from Laguna Niguel</h2>
+  <p>
+    The spa is in downtown San Clemente, about 12 miles away. Most drives take 20 to 30
+    minutes. Allow longer in the late afternoon.
+  </p>
+</TownPage>

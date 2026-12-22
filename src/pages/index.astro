@@ -35,8 +35,8 @@ const treatments = [
 ---
 <Base
   overlayNav
-  title="Skin Restore | San Clemente Med Spa & Medical-Grade Facials"
-  description="Medical-grade facials, microchanneling and RF skin tightening in San Clemente, CA. Seventeen years' experience and one licensed esthetician, every visit."
+  title="Facial Spa in San Clemente, CA | Skin Restore"
+  description="Medical-grade facials in San Clemente, CA: DiamondGlow, BREEZE cryo oxygen, dermaplaning and peels. One licensed esthetician with 17 years of experience."
 >
   <!-- Hero: full-screen photo, transparent header over it -->
   <section class="hero">
@@ -45,8 +45,8 @@ const treatments = [
       width="1200" height="1836" fetchpriority="high" />
     <div class="hero__scrim"></div>
     <div class="page hero__inner">
-      <p class="hero__loc">San Clemente Med Spa</p>
-      <h1>Medical-grade skin care</h1>
+      <p class="hero__loc">San Clemente Facial Spa</p>
+      <h1><span class="nobr">Medical-grade</span> facials</h1>
       <p class="hero__tag">{b.tagline}</p>
       <div class="hero__appt"><ApptOnly tone="light" /></div>
       <div class="hero__cta">
@@ -219,6 +219,7 @@ const treatments = [
   .hero__inner { position: relative; padding-block: clamp(3rem, 8vw, 6rem); width: 100%; }
   .hero__loc { color: rgba(255,255,255,.85); font-size: var(--t-xs); letter-spacing: .16em; text-transform: uppercase; font-weight: 500; margin: 0 0 var(--s-3); }
   .hero__inner h1 { color: #fff; max-width: 14ch; font-size: clamp(2.8rem, 1.6rem + 4.6vw, 5.4rem); line-height: 1.02; }
+  .nobr { white-space: nowrap; }
   .hero__tag { font-family: var(--display); font-weight: 300; color: rgba(255,255,255,.92); font-size: var(--t-md); letter-spacing: .04em; margin: var(--s-4) 0 0; }
   .hero__appt { margin-top: var(--s-5); }
   .hero__cta { display: flex; align-items: center; gap: var(--s-4); flex-wrap: wrap; margin-top: var(--s-6); }
