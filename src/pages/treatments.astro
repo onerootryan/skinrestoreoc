@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BookButton from '../components/BookButton.astro';
 import ApptOnly from '../components/ApptOnly.astro';
 import { business as b } from '../data/business.js';
+import { prices, priceLine } from '../data/prices.js';
 
 const treatments = [
   { href: '/diamondglow', name: 'DiamondGlow',
@@ -26,6 +27,7 @@ const treatments = [
 ];
 
 const alsoAvailable = [
+  { name: 'DiamondGlow + BREEZE Signature Facial', service: 'signature-facial', line: 'DiamondGlow’s 3-in-1 technology exfoliates, extracts and infuses a targeted serum, then BREEZE cryo oxygen restores hydration to dull, dehydrated skin. No downtime.' },
   { name: 'DiamondGlow Chest with Peel', line: 'DiamondGlow for the décolleté, finished with a peel. The chest shows sun damage earlier than the face and is usually left out of a routine entirely.' },
   { name: 'Chest and back treatments', line: 'Congestion and sun damage on the chest and back, treated separately from the face. Mention it when booking so we can allow the time.' },
 ];
@@ -67,7 +69,10 @@ const alsoAvailable = [
           <li class="tlist__item">
             <a class="tlist__link" href={t.href}>
               <h3 class="tlist__name">{t.name}</h3>
-              <p class="tlist__line">{t.line}</p>
+              <div>
+                <p class="tlist__line">{t.line}</p>
+                <p class="tlist__price">{priceLine(prices[t.href.slice(1)])}</p>
+              </div>
             </a>
           </li>
         ))}
@@ -82,6 +87,8 @@ const alsoAvailable = [
         <li class="alist__item">
           <h3 class="alist__name">{a.name}</h3>
           <p class="alist__line">{a.line}</p>
+          {a.service && <p class="alist__price">{priceLine(prices[a.service])}</p>}
+          {a.service && <p class="alist__book"><a href={`${b.bookingUrl}/${b.bookingServices[a.service]}`} target="_blank" rel="noopener">Book the {a.name}</a></p>}
         </li>
       ))}
     </ul>
@@ -95,12 +102,14 @@ const alsoAvailable = [
     <div class="page section prose">
       <h2>Not sure where to start?</h2>
       <p>
-        That's the most common way people come in, and it's the right reason. Book a
-        consultation and we'll look at your skin together, talk through what's
-        realistic, and build a plan. No pressure and no packages you don't need.
+        That's the most common way people come in, and it's the right reason. New
+        clients can book a free 30-minute consultation: we'll look at your skin
+        together, talk through what's realistic and help you choose a treatment.
+        No pressure and no packages you don't need.
       </p>
+      <p>{b.bookingPolicy}</p>
       <div class="cta-row">
-        <BookButton label="Book a consultation" tone="light" />
+        <BookButton label="Book a free consultation" tone="light" service="consultation" />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
     </div>
@@ -144,6 +153,9 @@ const alsoAvailable = [
   .alist__item { margin: 0; }
   .alist__name { font-size: var(--t-base); font-weight: 400; margin-bottom: var(--s-2); }
   .alist__line { font-size: var(--t-sm); color: var(--ink-70); margin: 0; }
+
+  .tlist__price, .alist__price { font-size: var(--t-sm); color: var(--marine); margin: var(--s-2) 0 0; }
+  .alist__book { font-size: var(--t-sm); margin: var(--s-2) 0 0; }
 
   .cta-row { display: flex; align-items: center; gap: var(--s-5); flex-wrap: wrap; margin-top: var(--s-6); }
 

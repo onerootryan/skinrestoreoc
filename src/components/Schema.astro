@@ -58,6 +58,16 @@ if (service) {
     provider: { '@id': `${siteUrl}/#business` },
     areaServed: b.areasServed.map((n) => ({ '@type': 'Place', name: n })),
     url: `${siteUrl}${Astro.url.pathname}`,
+    ...(service.price && {
+      offers: {
+        '@type': 'Offer',
+        priceSpecification: {
+          '@type': 'PriceSpecification',
+          priceCurrency: 'USD',
+          [service.priceFrom ? 'minPrice' : 'price']: service.price,
+        },
+      },
+    }),
   });
 }
 

@@ -93,7 +93,7 @@ If you'd like to know whether it suits your skin, ask about it at your appointme
 
 A face oil works on the surface, day to day. A professional treatment can help reset dry, dehydrated skin so your home routine has a better starting point.
 
-[BREEZE Cryo Oxygen](/oxygen-facial) is the treatment on the menu most focused on hydration. It uses pressurized air to deliver serums chosen for your skin, with nothing abrasive touching your face. Each session combines lymphatic drainage, gentle exfoliation and a targeted serum infusion, takes about 30 to 45 minutes, and has no downtime.
+[BREEZE Cryo Oxygen](/oxygen-facial) is the treatment on the menu most focused on hydration. It uses pressurized air to deliver serums chosen for your skin, with nothing abrasive touching your face. Each session combines lymphatic drainage, gentle exfoliation and a targeted serum infusion, takes 75 minutes, and has no downtime.
 
 [DermaPlane](/dermaplaning) suits dry skin that looks dull or flaky. It clears away dead surface cells and fine peach fuzz, which can help serums and oils reach fresher skin rather than sitting on top of a dry layer. It's available as a standalone treatment of about 30 minutes or as a shorter add-on, and it pairs well with BREEZE.
 

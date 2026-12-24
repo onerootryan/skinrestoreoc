@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BookButton from '../components/BookButton.astro';
 import ApptOnly from '../components/ApptOnly.astro';
 import { business as b } from '../data/business.js';
+import { prices, priceLine } from '../data/prices.js';
 
 // A starting point for "facial near me" searches: helps a first-time client
 // pick a facial, then hands off to the individual treatment pages.
@@ -27,6 +28,8 @@ const choices = [
     when: 'A teenager needs a professional clean-up and a simple routine to follow at home.' },
 ];
 
+const consultUrl = `${b.bookingUrl}/${b.bookingServices.consultation}`;
+
 // Concern guides: point to the existing facials above, not extra treatments.
 const guides = [
   { href: '/acne-facial', name: 'Breakout-prone skin', when: 'Which of these facials suit oily, congested skin.' },
@@ -35,7 +38,7 @@ const guides = [
 
 const faqs = [
   { q: 'Which facial should I book for my first visit?',
-    a: 'If you are unsure, book DiamondGlow or a consultation. Demi looks at your skin first and will suggest a different treatment on the day if another one suits you better.' },
+    a: 'If you are unsure, book DiamondGlow. Demi looks at your skin first and will suggest a different treatment on the day if another one suits you better. If you would rather talk first, new clients can book a free 30-minute consultation.' },
   { q: 'Is there downtime after a facial?',
     a: 'Most of our facials have none, and you can go straight back to your day. Chemical peels and micro channeling can mean a few days of flaking or redness; you will be told before the treatment starts.' },
   { q: 'How often should I get a facial?',
@@ -88,6 +91,11 @@ const service = {
         <BookButton label="Book a facial" />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
+      <p class="intro__consult">
+        Not sure which facial fits?{' '}
+        <a href={consultUrl} target="_blank" rel="noopener">Book a free 30-minute consultation</a>{' '}
+        for new clients.
+      </p>
       <div class="intro__appt"><ApptOnly /></div>
     </div>
     <div class="intro__fig">
@@ -109,6 +117,7 @@ const service = {
             <a class="tlist__link" href={c.href}>
               <h3 class="tlist__name">{c.name}</h3>
               <p class="tlist__line">{c.when}</p>
+              <p class="tlist__price">{priceLine(prices[c.href.slice(1)])}</p>
             </a>
           </li>
         ))}
@@ -136,10 +145,18 @@ const service = {
       <li>Simple aftercare advice and, if useful, a plan for your next visits.</li>
     </ul>
     <h2>Pricing</h2>
+    <ul>
+      {choices.map((c) => (
+        <li><a href={c.href}>{c.name}</a>: {priceLine(prices[c.href.slice(1)])}</li>
+      ))}
+      <li><a href={`${b.bookingUrl}/${b.bookingServices['back-facial']}`} target="_blank" rel="noopener">Back Facial</a>: {priceLine(prices['back-facial'])}</li>
+    </ul>
     <p>
-      Pricing is confirmed at your consultation, once the treatment and any add-ons are
-      agreed. Call <a href={b.phoneHref}>{b.phone}</a> to talk it through.
+      Not sure which one you need? New clients can{' '}
+      <a href={consultUrl} target="_blank" rel="noopener">book a free 30-minute consultation</a>,
+      or call <a href={b.phoneHref}>{b.phone}</a> and we'll help you choose.
     </p>
+    <p>{b.bookingPolicy}</p>
   </section>
 
   <section class="section--wash">
@@ -188,6 +205,8 @@ const service = {
   .tlist__link { display: grid; grid-template-columns: 16rem 1fr; gap: var(--s-5); padding-block: var(--s-4); text-decoration: none; color: var(--ink); align-items: baseline; }
   .tlist__link:hover .tlist__name { color: var(--marine); }
   .tlist__name { font-size: var(--t-md); }
+  .tlist__price { font-size: var(--t-sm); color: var(--marine); margin: var(--s-2) 0 0; }
+  .intro__consult { font-size: var(--t-sm); margin: var(--s-4) 0 0; }
   .tlist__line { font-size: var(--t-sm); color: var(--ink-70); margin: 0; max-width: 56ch; }
 
   .faq { margin-top: var(--s-5); border-top: 1px solid var(--sand-d); max-width: 48rem; }
@@ -202,7 +221,7 @@ const service = {
 
   @media (max-width: 60rem) {
     .intro { grid-template-columns: 1fr; }
-    .intro__fig { order: -1; max-width: 26rem; }
+    .intro__fig { max-width: 26rem; } /* below the text, so the Book button shows sooner on phones */
     .tlist__link { grid-template-columns: 1fr; gap: var(--s-2); }
   }
 </style>

@@ -32,6 +32,28 @@ export const business = {
   // Standalone Square Appointments booking flow — lives on Square's domain,
   // so it keeps working after skinrestoreoc.com moves to Netlify.
   bookingUrl: 'https://book.squareup.com/appointments/iqeoshu0dfmonc/location/LRDN4QX13C2V0/services',
+  // Square service each Book button opens, so a visitor lands on the treatment
+  // they were reading about instead of the full menu. Key = treatment page slug
+  // (plus signature-facial, which has no page of its own). Value = the ID at the
+  // end of that service's URL on the booking page. If a service is hidden or
+  // removed in Square, Square falls back to the full menu. Chemical peels are left
+  // out on purpose: there are several peels, so that page opens the full menu.
+  bookingServices: {
+    consultation: 'ZIA4HGT6RBRIQ6FSR2P53SWE', // free 30 minutes, new clients; online since Dec 22, 2026
+    'signature-facial': 'U36PP45XEHVXDJZKOXF63FCS', // DiamondGlow + BREEZE Signature Facial
+    diamondglow: 'HL5HBVEDDTE56N4P7Z7NY4KS',
+    'oxygen-facial': 'O2D6GIGEK46YYSFX5U5DHHUD',
+    'rf-skin-tightening': 'UZ33PCJ5LCFZLYKCFKSAUKS6',
+    'cryo-facial': 'QE7LFDLZYGVSXAQRO5TXOZGY',
+    dermaplaning: '25RPJWM6IHDTYNS6FO7M3LSG',
+    microchanneling: 'UDASUT3HNDB2JKOW4WCBLOAS',
+    'teen-facial': 'JOVO2EGI3BRI5BEZABA5IWVP',
+    'back-facial': 'I3BW3K23OKAQXZB34OOJOTMG',
+    biorepeel: '2X7RPJ5SNNS6V7Q55XTYL7PP',
+  },
+  // Matches the cancellation settings in Square (card required since Dec 22, 2026).
+  // Applies to every online booking, including the free consultation.
+  bookingPolicy: "A card is required to book online. It is not charged when you book. A $50 fee may apply to missed appointments and to cancellations or changes made with less than 48 hours' notice.",
   // Turns on the Shop link in the nav, the footer, and the homepage product
   // section, all at once. Switched on Nov 13, 2026, ahead of the Skin Restore Rx
   // launch on Nov 15 (Ryan's call: visitors see the coming-soon page until the
