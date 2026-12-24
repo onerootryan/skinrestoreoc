@@ -28,6 +28,8 @@ const choices = [
     when: 'A teenager needs a professional clean-up and a simple routine to follow at home.' },
 ];
 
+const consultUrl = `${b.bookingUrl}/${b.bookingServices.consultation}`;
+
 // Concern guides: point to the existing facials above, not extra treatments.
 const guides = [
   { href: '/acne-facial', name: 'Breakout-prone skin', when: 'Which of these facials suit oily, congested skin.' },
@@ -89,6 +91,11 @@ const service = {
         <BookButton label="Book a facial" />
         <a class="tel" href={b.phoneHref}>or call {b.phone}</a>
       </div>
+      <p class="intro__consult">
+        Not sure which facial fits?{' '}
+        <a href={consultUrl} target="_blank" rel="noopener">Book a free 30-minute consultation</a>{' '}
+        for new clients.
+      </p>
       <div class="intro__appt"><ApptOnly /></div>
     </div>
     <div class="intro__fig">
@@ -110,6 +117,7 @@ const service = {
             <a class="tlist__link" href={c.href}>
               <h3 class="tlist__name">{c.name}</h3>
               <p class="tlist__line">{c.when}</p>
+              <p class="tlist__price">{priceLine(prices[c.href.slice(1)])}</p>
             </a>
           </li>
         ))}
@@ -141,10 +149,11 @@ const service = {
       {choices.map((c) => (
         <li><a href={c.href}>{c.name}</a>: {priceLine(prices[c.href.slice(1)])}</li>
       ))}
+      <li><a href={`${b.bookingUrl}/${b.bookingServices['back-facial']}`} target="_blank" rel="noopener">Back Facial</a>: {priceLine(prices['back-facial'])}</li>
     </ul>
     <p>
       Not sure which one you need? New clients can{' '}
-      <a href={`${b.bookingUrl}/${b.bookingServices.consultation}`} target="_blank" rel="noopener">book a free 30-minute consultation</a>,
+      <a href={consultUrl} target="_blank" rel="noopener">book a free 30-minute consultation</a>,
       or call <a href={b.phoneHref}>{b.phone}</a> and we'll help you choose.
     </p>
     <p>{b.bookingPolicy}</p>
@@ -196,6 +205,8 @@ const service = {
   .tlist__link { display: grid; grid-template-columns: 16rem 1fr; gap: var(--s-5); padding-block: var(--s-4); text-decoration: none; color: var(--ink); align-items: baseline; }
   .tlist__link:hover .tlist__name { color: var(--marine); }
   .tlist__name { font-size: var(--t-md); }
+  .tlist__price { font-size: var(--t-sm); color: var(--marine); margin: var(--s-2) 0 0; }
+  .intro__consult { font-size: var(--t-sm); margin: var(--s-4) 0 0; }
   .tlist__line { font-size: var(--t-sm); color: var(--ink-70); margin: 0; max-width: 56ch; }
 
   .faq { margin-top: var(--s-5); border-top: 1px solid var(--sand-d); max-width: 48rem; }
@@ -210,7 +221,7 @@ const service = {
 
   @media (max-width: 60rem) {
     .intro { grid-template-columns: 1fr; }
-    .intro__fig { order: -1; max-width: 26rem; }
+    .intro__fig { max-width: 26rem; } /* below the text, so the Book button shows sooner on phones */
     .tlist__link { grid-template-columns: 1fr; gap: var(--s-2); }
   }
 </style>

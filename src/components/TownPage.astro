@@ -5,6 +5,7 @@
 // address, in San Clemente, so never imply there is a location in the town.
 import Base from '../layouts/Base.astro';
 import BookButton from './BookButton.astro';
+import { prices, priceLine } from '../data/prices.js';
 import ApptOnly from './ApptOnly.astro';
 import Review from './Review.astro';
 import { business as b } from '../data/business.js';
@@ -46,6 +47,7 @@ const mapsUrl = 'https://www.google.com/maps/dir/?api=1&destination=' +
             <a class="tlist__link" href={c.href}>
               <h3 class="tlist__name">{c.name}</h3>
               <p class="tlist__line">{c.line}</p>
+              <p class="tlist__price">{priceLine(prices[c.priceKey ?? c.href.slice(1)])}</p>
             </a>
           </li>
         ))}
@@ -56,6 +58,12 @@ const mapsUrl = 'https://www.google.com/maps/dir/?api=1&destination=' +
 
   <section class="section page prose body">
     <slot />
+    <h2>Booking</h2>
+    <p>
+      Not sure which one you need? New clients can{' '}
+      <a href={`${b.bookingUrl}/${b.bookingServices.consultation}`} target="_blank" rel="noopener">book a free 30-minute consultation</a>.
+      {' '}{b.bookingPolicy}
+    </p>
     <p>
       <strong>{b.street}, {b.city}, {b.region} {b.postal}</strong><br />
       <a href={mapsUrl} target="_blank" rel="noopener">Get directions</a>
@@ -110,6 +118,7 @@ const mapsUrl = 'https://www.google.com/maps/dir/?api=1&destination=' +
   .tlist__link { display: grid; grid-template-columns: 16rem 1fr; gap: var(--s-5); padding-block: var(--s-4); text-decoration: none; color: var(--ink); align-items: baseline; }
   .tlist__link:hover .tlist__name { color: var(--marine); }
   .tlist__name { font-size: var(--t-md); }
+  .tlist__price { font-size: var(--t-sm); color: var(--marine); margin: var(--s-2) 0 0; }
   .tlist__line { font-size: var(--t-sm); color: var(--ink-70); margin: 0; max-width: 56ch; }
 
   .body :global(h2) { margin-bottom: var(--s-4); }
@@ -128,7 +137,7 @@ const mapsUrl = 'https://www.google.com/maps/dir/?api=1&destination=' +
 
   @media (max-width: 60rem) {
     .intro { grid-template-columns: 1fr; }
-    .intro__fig { order: -1; max-width: 26rem; }
+    .intro__fig { max-width: 26rem; } /* below the text, so the Book button shows sooner on phones */
     .tlist__link { grid-template-columns: 1fr; gap: var(--s-2); }
   }
 </style>

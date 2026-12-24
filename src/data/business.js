@@ -48,6 +48,7 @@ export const business = {
     dermaplaning: '25RPJWM6IHDTYNS6FO7M3LSG',
     microchanneling: 'UDASUT3HNDB2JKOW4WCBLOAS',
     'teen-facial': 'JOVO2EGI3BRI5BEZABA5IWVP',
+    'back-facial': 'I3BW3K23OKAQXZB34OOJOTMG',
     biorepeel: '2X7RPJ5SNNS6V7Q55XTYL7PP',
   },
   // Matches the cancellation settings in Square (card required since Dec 22, 2026).

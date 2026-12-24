@@ -1,4 +1,4 @@
-// Prices and appointment lengths, copied from Square (checked Dec 22, 2026).
+// Prices and appointment lengths, copied from Square (checked Dec 24, 2026).
 // Square is the source of truth: when Demi changes a price or length there,
 // change it here too. Key = treatment page slug.
 //   price: dollars. Leave it out when Square lists the price as variable.
@@ -26,6 +26,7 @@ export const prices = {
     other: [{ name: 'Micro-Channeling with Infusion', price: 325, minutes: 75 }],
   },
   'teen-facial': { minutes: 75 },
+  'back-facial': { price: 150, minutes: 30 }, // no page of its own; listed on /facials
   biorepeel: { price: 275, minutes: 90 },
 };
 

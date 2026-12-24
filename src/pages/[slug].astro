@@ -204,7 +204,7 @@ const review = reviews[reviewFor[t.slug] ?? 'amy'];
 
   @media (max-width: 60rem) {
     .intro { grid-template-columns: 1fr; }
-    .intro__fig { order: -1; max-width: 26rem; }
+    .intro__fig { max-width: 26rem; } /* below the text, so the Book button shows sooner on phones */
     .body { grid-template-columns: 1fr; }
     .body__side { order: -1; }
     .side { position: static; }
