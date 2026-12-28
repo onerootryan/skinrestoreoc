@@ -6,6 +6,7 @@ import Schema from '../components/Schema.astro';
 import { siteUrl, business } from '../data/business.js';
 const ads = business.googleAds ?? {};
 const ga4Id = business.ga4Id ?? '';
+const metaPixelId = business.metaPixelId ?? '';
 // One gtag.js load serves both Google Ads and GA4.
 const tagId = ads.id || ga4Id;
 
@@ -86,6 +87,30 @@ const fullTitle = title.includes('Skin Restore') ? title : `${title} | Skin Rest
           });
         </script>
       </>
+    )}
+
+    {metaPixelId && (
+      <script is:inline define:vars={{ metaPixelId }}>
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+        document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', metaPixelId);
+        fbq('track', 'PageView');
+        // Same moments the Google tags count: Book click, phone click, contact form.
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[href]');
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+          if (/book\.squareup\.com|^\/book\b/.test(href)) fbq('track', 'Lead', { content_name: 'book_click' });
+          else if (/^tel:/.test(href)) fbq('track', 'Contact', { content_name: 'phone_click' });
+        });
+        document.addEventListener('submit', function (e) {
+          var f = e.target;
+          if (f && f.getAttribute && f.getAttribute('name') === 'contact') fbq('track', 'Contact', { content_name: 'contact_form' });
+        });
+      </script>
     )}
 
     <Schema service={service} faqs={faqs} article={article} blog={blog} />
