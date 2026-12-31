@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BookButton from '../components/BookButton.astro';
 import ApptOnly from '../components/ApptOnly.astro';
 import { business as b } from '../data/business.js';
+import { prices, priceLine } from '../data/prices.js';
 import { reviews } from '../data/reviews.js';
 import Review from '../components/Review.astro';
 
@@ -104,6 +105,7 @@ const treatments = [
           </a>
           <h3 class="sig__name"><a href={t.href}>{t.name}</a></h3>
           <p class="sig__line">{t.line}</p>
+          <p class="sig__price">{priceLine(prices[t.service])}</p>
           <div class="sig__actions">
             <a class="sig__more" href={t.href}>Learn more</a>
             <BookButton label="Book" quiet service={t.service} />
@@ -246,6 +248,7 @@ const treatments = [
   .sig__name a { color: var(--ink); text-decoration: none; }
   .sig__name a:hover { color: var(--marine); }
   .sig__line { font-size: var(--t-sm); color: var(--ink-70); flex: 1; }
+  .sig__price { font-size: var(--t-sm); color: var(--marine); margin: var(--s-3) 0 0; }
   .sig__actions { display: flex; align-items: center; gap: var(--s-5); margin-top: var(--s-4); }
   .sig__more { font-size: var(--t-sm); font-weight: 500; }
 
